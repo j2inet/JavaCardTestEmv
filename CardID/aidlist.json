@@ -1,0 +1,498 @@
+[
+  {
+    "aid": "315041592E5359532E4444463031",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "Visa Payment System Environment - PSE (1PAY.SYS.DDF01)",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "325041592E5359532E4444463031",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "Visa Proximity Payment System Environment - PPSE (2PAY.SYS.DDF01)",
+    "description": "Visa payWave for Mobile",
+    "type": ""
+  },
+  {
+    "aid": "44464D46412E44466172653234313031",
+    "vendor": "DeviceFidelity",
+    "country": "United States",
+    "name": "DeviceFidelity In2Pay DFare applet",
+    "description": "https://www.nfcworld.com/2010/11/24/35207/devicefidelity-adds-nfc-support-for-android-and-mifare/",
+    "type": ""
+  },
+  {
+    "aid": "504F4B455231",
+    "vendor": "",
+    "country": "",
+    "name": "GP PokerDemo",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "534B542E4D454D4245523031",
+    "vendor": "",
+    "country": "",
+    "name": "SKT",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "534C4243525950544F",
+    "vendor": "",
+    "country": "",
+    "name": "SLB PKI",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "6D6966617265",
+    "vendor": "",
+    "country": "",
+    "name": "MiFare",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A00000000101",
+    "vendor": "PBS Danmønt A/S",
+    "country": "Denmark",
+    "name": "MUSCLE Card Applet",
+    "description": "(Unlicensed use of this RID. Proposal to use A000000323 instead)",
+    "type": ""
+  },
+  {
+    "aid": "A00000000201",
+    "vendor": "Mondex International Ltd.",
+    "country": "United Kingdom",
+    "name": "MONDEX",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A0000000030000",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": " Global Platform CardManager (VSDC)",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A000000003000000",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "(VISA) Card Manager",
+    "description": "Used by most GP2.1.1 cards / Oberthur OP201 cards. Visa Proprietary Card Manager AID for OpenPlatform cards (visa.openplatform).",
+    "type": "GP"
+  },
+  {
+    "aid": "A00000000300037561",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "Bonuscard",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A00000000305076010",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA ELO Credit",
+    "description": "",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000031010",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA Debit/Credit (Classic)",
+    "description": "Standard/Gold VISA credit card",
+    "type": "EMV"
+  },
+  {
+    "aid": "A000000003101001",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA Credit",
+    "description": "",
+    "type": "EMV"
+  },
+  {
+    "aid": "A000000003101002",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA Debit",
+    "description": "",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000031111",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "Visa ????",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A0000000032010",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA Electron",
+    "description": "VISA Electron (Debit)",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000032020",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA",
+    "description": "V PAY",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000033010",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA Interlink",
+    "description": "VISA Interlink",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000033060",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "Visa PreAutorized?",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A0000000034010",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA Specific",
+    "description": "Visa Specific",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000035010",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA Specific",
+    "description": "Visa Specific",
+    "type": "EMV"
+  },
+  {
+    "aid": "A000000003534441",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "Schlumberger Security Domain",
+    "description": "",
+    "type": "GP"
+  },
+  {
+    "aid": "A0000000035350",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "Security Domain",
+    "description": "OCS Oberthur Card System Security Domain Package AID / VGP Card Manager (for ISD and ASD)",
+    "type": "GP"
+  },
+  {
+    "aid": "A000000003535041",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "Security Domain",
+    "description": "OCS Oberthur Card System Security Domain Applet AID / VGP Card Manager (for ISD and ASD)",
+    "type": "GP"
+  },
+  {
+    "aid": "A0000000036000",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "ATM card?",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A0000000036010",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "Domestic Visa Cash Stored Value",
+    "description": "",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000036020",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "International Visa Cash Stored Value",
+    "description": "",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000038002",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA Auth, VisaRemAuthen EMV-CAP (DPA)",
+    "description": "VISA Auth dynamic passcode authentication (DPA). Used by Barclays/HBOS",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000038010",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA Plus",
+    "description": "VISA plus",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000039010",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA Loyalty",
+    "description": "",
+    "type": "EMV"
+  },
+  {
+    "aid": "A000000003999910",
+    "vendor": "Visa International",
+    "country": "United States",
+    "name": "VISA Proprietary ATM",
+    "description": "",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000040000",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MasterCard Card Manager",
+    "description": "Security Domain",
+    "type": "GP"
+  },
+  {
+    "aid": "A00000000401",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MasterCard PayPass",
+    "description": "AEPM (Association Européenne Payez Mobile)",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000041010",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MasterCard Credit/Debit (Global)",
+    "description": "Standard MasterCard",
+    "type": "EMV"
+  },
+  {
+    "aid": "A00000000410101213",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MasterCard Credit",
+    "description": "Standard MasterCard",
+    "type": "EMV"
+  },
+  {
+    "aid": "A00000000410101215",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MasterCard Credit",
+    "description": "Standard MasterCard",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000041010BB5449435301",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "[UNKNOWN],",
+    "description": "Some co-branded card?",
+    "type": ""
+  },
+  {
+    "aid": "A0000000041010C0000301",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "Comptant (CarreFour Banque)",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A0000000041010C0000302",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "Credit Pass (CarreFour Banque)",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A0000000042010",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MasterCard Specific",
+    "description": "MasterCard Specific",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000042203",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MasterCard Specific",
+    "description": "MasterCard U.S. Maestro",
+    "type": ""
+  },
+  {
+    "aid": "A0000000043010",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MasterCard Specific",
+    "description": "MasterCard Specific",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000043060",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "Maestro (Debit)",
+    "description": "Maestro (Debit) Card",
+    "type": "EMV"
+  },
+  {
+    "aid": "A000000004306001",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "Maestro (Debit)",
+    "description": "Maestro (Debit) Card",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000044010",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MasterCard Specific",
+    "description": "MasterCard Specific",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000045000",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MODS",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A0000000045010",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MasterCard Specific",
+    "description": "MasterCard Specific",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000045555",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "APDULogger",
+    "description": "AID on Cirrus Test Card",
+    "type": ""
+  },
+  {
+    "aid": "A0000000046000",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "Cirrus",
+    "description": "Mastercard Cirrus (Interbank Network) ATM card only",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000046010",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "Cirrus",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A0000000048002",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "SecureCode Auth EMV-CAP",
+    "description": "Chip Authentication Protocol (CAP). Works with NatWest or SecureCode Aut",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000049999",
+    "vendor": "Mastercard International",
+    "country": "United States",
+    "name": "MasterCard PayPass??",
+    "description": "",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000050001",
+    "vendor": "Switch Card Services Ltd.",
+    "country": "United Kingdom",
+    "name": "Maestro UK",
+    "description": "UK Domestic Maestro - Switch (debit card)",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000050002",
+    "vendor": "Switch Card Services Ltd.",
+    "country": "United Kingdom",
+    "name": "Solo",
+    "description": "UK Domestic Maestro - Switch (debit card)",
+    "type": "EMV"
+  },
+  {
+    "aid": "A0000000090001FF44FF1289",
+    "vendor": "ETSI",
+    "country": "France",
+    "name": "Orange",
+    "description": "Orange UK",
+    "type": ""
+  },
+  {
+    "aid": "A0000000101030",
+    "vendor": "Europay International",
+    "country": "Belgium",
+    "name": "Maestro-CH",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A00000001800",
+    "vendor": "GEMPLUS",
+    "country": "France",
+    "name": "Gemplus ?",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A0000000180F00000167",
+    "vendor": "GEMPLUS",
+    "country": "France",
+    "name": "Gemclub Loyalty",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A0000000181001",
+    "vendor": "GEMPLUS",
+    "country": "France",
+    "name": "com.gemplus.javacard.util packages",
+    "description": "",
+    "type": ""
+  },
+  {
+    "aid": "A000000018434D",
+    "vendor": "GEMPLUS",
+    "country": "France",
+    "name": "Gemplus card manager",
+    "description": "434D = CM (ascii). Security domain for some GCX/GXP cards (GemXpresso Pro) (Gemalto)",
+    "type": "GP"
+  }
+]
