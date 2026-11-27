@@ -5,7 +5,7 @@
 #include <map>
 #include <string>
 
-extern const std::map<DWORD, std::wstring> ApduErrorNameMap;
+extern std::map<DWORD, std::wstring> ApduErrorNameMap;
 
 
 class APDU

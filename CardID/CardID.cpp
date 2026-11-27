@@ -368,6 +368,30 @@ private:
 		return result;
 	}
 
+	void ProcessCustomApp(SCARDHANDLE hCard)
+	{
+		const std::vector<uint8_t> aidHex = { 0xA0, 0xB0, 0xC0, 0x00, 0x62, 0x03, 0x01, 0x0C, 0x01 };
+		auto selectCommand = APDU::SelectApplication(aidHex);
+		auto response = APDUTransmit(hCard, selectCommand);
+		if (response.success())
+		{
+			std::wcout << ANSIColors::Green << L"Successfully selected custom AID." << ANSIColors::Reset << std::endl;
+			std::wcout << ANSIColors::Cyan << DataToHex(response.responseData()) << ANSIColors::Reset << std::endl;
+			auto parsedData = BerTlvParser::parse(response.responseData());
+			for (const auto& node : parsedData) {
+				PrintNode(node);
+			}
+			auto a = APDU(0x00, 0x20, 0x00, 0x00, {}, 0);
+			auto response = APDUTransmit(hCard, a ); // Read Record command)	
+
+		}
+		else
+		{
+			std::wcout << ANSIColors::Red << L"Failed to select custom AID." << ANSIColors::Reset << std::endl;
+			PrintAdpuError((response.sw1() << 8) | response.sw2());
+		}
+	}
+
 	void ProcessCard()
 	{
 		std::wcout << ANSIColors::Blue << L"Processing card in reader: " << m_readerName << ANSIColors::Reset << std::endl;
@@ -375,6 +399,7 @@ private:
 		SCARDHANDLE hCard;
 		auto result = SCardConnectW(m_hContext, m_readerName.c_str(), SCARD_SHARE_SHARED, SCARD_PROTOCOL_T1 | SCARD_PROTOCOL_T0, &hCard, &m_activeProtocol);
 
+		ProcessCustomApp(hCard);
 		for (const auto& aidInfo : aidList)
 		{
 			//std::wcout << ANSIColors::Cyan << L"Checking AID: " << aidInfo->getName() << L" (" << aidInfo->getDescription() << L")" << ANSIColors::Reset << std::endl;

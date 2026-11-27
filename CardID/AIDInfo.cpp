@@ -87,6 +87,10 @@ const std::vector<std::shared_ptr<AIDInfo>>& AIDInfo::getAIDList()
 		size_t resourceSize;
 		void* resourceData;
 		HRSRC  hRes = FindResource(NULL, MAKEINTRESOURCE(IDR_AIDLIST), L"TEXT");
+		if (hRes == NULL)
+		{
+			throw std::runtime_error("Failed to find resource");
+		}
 		HGLOBAL hData = LoadResource(NULL, hRes);
 		resourceSize = SizeofResource(NULL, hRes);
 		resourceData = LockResource(hData);

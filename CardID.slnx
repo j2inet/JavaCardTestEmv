@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CardID/CardID.vcxproj" />
+  <Project Path="CardID/CardID.vcxproj" Id="4ae549b6-810b-4775-b3a2-32236ff7aa9f" />
 </Solution>
