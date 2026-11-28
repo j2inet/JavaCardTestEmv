@@ -1,0 +1,2 @@
+javac -g -d .\ -classpath ".;%JC_HOME_TOOLS%\lib\api_classic.jar"  CountApp.java
+  converter -classdir c:\shares\Java\JavaCard\temp -exportpath %JC_HOME_TOOLS%\api_export_files -out CAP -applet 0xA0:0xB0:0xC0:0x00:0x62:0x03:0x01:0x0C:0x01 net.j2i.example.CountApp  net.j2i.example  0xA0:0xB0:0xC0:0x00:0x62:0x03:0x01:0x0C 1.0
