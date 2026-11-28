@@ -16,6 +16,7 @@ public:
 	const std::vector<uint8_t> getData();
 	const std::vector<uint8_t> serialize();
 
+	void setLE(uint8_t le) { this->has_le = true; this->length_expected = le; }
 	static APDU SelectApplication(std::vector<uint8_t> AID);
 
 private:

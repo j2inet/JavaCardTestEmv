@@ -27,7 +27,6 @@ public class CountApp extends Applet {
     private static short appendShort(short num, byte[] buf, short off) {
         if (num < 0) {
             buf[off++] = (byte) '-';
-        } else {
             num = (short) -num;
         }
 

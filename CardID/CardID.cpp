@@ -368,6 +368,23 @@ private:
 		return result;
 	}
 
+	std::wstring DataToString(std::vector<uint8_t> data)
+	{
+		//the vector has a series of ASCII codes. Convert those to a wstring
+		int wide_size = MultiByteToWideChar(CP_UTF8, MB_ERR_INVALID_CHARS, reinterpret_cast<char*>(data.data()), data.size(), nullptr, 0);
+		if (wide_size == 0)
+		{
+			throw std::runtime_error("Failed to convert data to string.");
+		}
+		std::wstring result(wide_size, 0);
+		int converted = MultiByteToWideChar(CP_UTF8, MB_ERR_INVALID_CHARS, reinterpret_cast<char*>(data.data()), data.size(), result.data(), wide_size);
+		if (converted == 0)
+		{
+			throw std::runtime_error("Failed to convert data to string.");
+		}
+		return result;
+	}
+
 	void ProcessCustomApp(SCARDHANDLE hCard)
 	{
 		const std::vector<uint8_t> aidHex = { 0xA0, 0xB0, 0xC0, 0x00, 0x62, 0x03, 0x01, 0x0C, 0x01 };
@@ -381,9 +398,26 @@ private:
 			for (const auto& node : parsedData) {
 				PrintNode(node);
 			}
-			auto a = APDU(0x00, 0x20, 0x00, 0x00, {}, 0);
-			auto response = APDUTransmit(hCard, a ); // Read Record command)	
+			std::vector<APDU> targetCommandList = {
+				APDU(0x00, 0x20, 0x00, 0x00,{}, 0),
+				APDU(0x00, 0x7e, 0x00, 0x00,{}, 0)
+			};
+			for (APDU a : targetCommandList)
+			{
+				while (true)
+				{
+					auto response = APDUTransmit(hCard, a); // Read Record command)	
+					if (response.sw1() == 0x6c) {
+						a.setLE(response.sw2());
+						continue;
+					}
 
+					std::wcout << DataToHex(response.responseData()) << std::endl;
+					std::wcout << DataToString(response.responseData()) << std::endl;
+
+					break;
+				}
+			}
 		}
 		else
 		{
